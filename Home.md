@@ -1,0 +1,2 @@
+Welcome to the Prohack-Challenge wiki!
+This was the first challenge I took after mastering a ton of data science concepts. It built my courage to participate in competitions and additional challenges and projects to help build my career as a Data Scientist. 
